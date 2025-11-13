@@ -28,6 +28,16 @@ export default function StylePage() {
         window.open('/sequential-tutor', '_blank')
       }
 
+      if (selected === 'Global') {
+        window.open('/global', '_blank')
+      }
+      if (selected === 'Visual') {
+        window.open('/visual', '_blank')
+      }
+
+     
+
+
       setMessage('Saved! Redirecting to dashboard...')
       setTimeout(() => (window.location.href = '/dashboard'), 500)
     } catch (e) {
